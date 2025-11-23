@@ -1,0 +1,20 @@
+﻿@model IEnumerable<desafio2.Models.ViewModels.PromedioAlumnoViewModels>
+<h2>Promedio de Notas por Alumno</h2>
+
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Nombre del Alumno</th>
+            <th>Promedio</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.NombreAlumno</td>
+                <td>@item.Promedio.ToString("0.00")</td>
+            </tr>
+        }
+    </tbody>
+</table>
